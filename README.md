@@ -21,3 +21,12 @@ Return the result as:
 - latest commit
 - next safe Git action
 
+## Test text insertion
+
+- Name: 최지수
+- 테스트 글자 삽입 확인용 문장입니다.
+- English text insertion test.
+- Number test: 12345
+- Symbol test: !@#$%
+- Mixed test: 최지수 / Codex / README / 테스트
+
